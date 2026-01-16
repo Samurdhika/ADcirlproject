@@ -1,0 +1,4 @@
+# build files
+*.o
+rock
+a.out
